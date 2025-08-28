@@ -1,0 +1,6 @@
+agent_name = "final-pipecat"
+image = "suyashsah/final-pipecat:0.1"
+secret_set = "final-pipecat-secrets"
+
+[scaling]
+	min_agents = 1
